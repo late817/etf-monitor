@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 02:13",
+ "generated_at": "2026-12-31 03:42",
  "demo": false,
  "funds": [
   {
@@ -13,98 +13,98 @@
      "code": "2330",
      "name": "台積電",
      "shares": 20216000.0,
-     "weight": 17.58,
+     "weight": 17.86,
      "cash_like": false
     },
     {
      "code": "3017",
      "name": "奇鋐",
      "shares": 7732000.0,
-     "weight": 7.88,
+     "weight": 7.67,
      "cash_like": false
     },
     {
      "code": "2454",
      "name": "聯發科",
      "shares": 4793000.0,
-     "weight": 7.16,
+     "weight": 7.24,
      "cash_like": false
     },
     {
      "code": "2383",
      "name": "台光電",
      "shares": 4959000.0,
-     "weight": 6.98,
+     "weight": 6.88,
      "cash_like": false
     },
     {
      "code": "3653",
      "name": "健策",
      "shares": 2689000.0,
-     "weight": 6.02,
+     "weight": 6.09,
      "cash_like": false
     },
     {
      "code": "3711",
      "name": "日月光投控",
      "shares": 27417000.0,
-     "weight": 5.79,
+     "weight": 5.73,
      "cash_like": false
     },
     {
      "code": "2345",
      "name": "智邦",
      "shares": 8132000.0,
-     "weight": 5.65,
+     "weight": 5.63,
      "cash_like": false
     },
     {
      "code": "3037",
      "name": "欣興",
      "shares": 20843000.0,
-     "weight": 5.15,
-     "cash_like": false
-    },
-    {
-     "code": "2308",
-     "name": "台達電",
-     "shares": 8106000.0,
-     "weight": 3.62,
-     "cash_like": false
-    },
-    {
-     "code": "6223",
-     "name": "旺矽",
-     "shares": 2833000.0,
-     "weight": 3.6,
+     "weight": 5.34,
      "cash_like": false
     },
     {
      "code": "3443",
      "name": "創意",
      "shares": 1288000.0,
-     "weight": 3.47,
+     "weight": 3.59,
+     "cash_like": false
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "shares": 8106000.0,
+     "weight": 3.59,
+     "cash_like": false
+    },
+    {
+     "code": "6223",
+     "name": "旺矽",
+     "shares": 2833000.0,
+     "weight": 3.52,
      "cash_like": false
     },
     {
      "code": "2327",
      "name": "國巨*",
      "shares": 23519000.0,
-     "weight": 3.26,
+     "weight": 3.23,
      "cash_like": false
     },
     {
      "code": "6669",
      "name": "緯穎",
      "shares": 4077561.0,
-     "weight": 2.72,
+     "weight": 2.73,
      "cash_like": false
     },
     {
      "code": "2368",
      "name": "金像電",
      "shares": 9220000.0,
-     "weight": 2.39,
+     "weight": 2.33,
      "cash_like": false
     },
     {
@@ -118,35 +118,35 @@
      "code": "6274",
      "name": "台燿",
      "shares": 7342000.0,
-     "weight": 1.66,
+     "weight": 1.65,
      "cash_like": false
     },
     {
      "code": "2303",
      "name": "聯電",
      "shares": 39621000.0,
-     "weight": 1.37,
+     "weight": 1.35,
      "cash_like": false
     },
     {
      "code": "6805",
      "name": "富世達",
      "shares": 1877000.0,
-     "weight": 1.02,
+     "weight": 1.01,
      "cash_like": false
     },
     {
      "code": "5274",
      "name": "信驊",
      "shares": 206900.0,
-     "weight": 0.84,
+     "weight": 0.82,
      "cash_like": false
     },
     {
      "code": "2449",
      "name": "京元電子",
      "shares": 7956450.0,
-     "weight": 0.55,
+     "weight": 0.54,
      "cash_like": false
     },
     {
@@ -160,14 +160,14 @@
      "code": "3533",
      "name": "嘉澤",
      "shares": 667000.0,
-     "weight": 0.47,
+     "weight": 0.48,
      "cash_like": false
     },
     {
      "code": "2317",
      "name": "鴻海",
      "shares": 4637000.0,
-     "weight": 0.43,
+     "weight": 0.42,
      "cash_like": false
     },
     {
@@ -188,7 +188,7 @@
      "code": "2618",
      "name": "長榮航",
      "shares": 16951000.0,
-     "weight": 0.32,
+     "weight": 0.33,
      "cash_like": false
     },
     {
@@ -237,14 +237,14 @@
      "code": "6515",
      "name": "穎崴",
      "shares": 69000.0,
-     "weight": 0.08,
+     "weight": 0.07,
      "cash_like": false
     },
     {
      "code": "4979",
      "name": "華星光",
      "shares": 444000.0,
-     "weight": 0.05,
+     "weight": 0.06,
      "cash_like": false
     },
     {
@@ -325,76 +325,76 @@
    "name": "主動復華未來50",
    "issuer": "復華投信",
    "status": "ok",
-   "data_date": "2026-12-29",
+   "data_date": "2026-12-30",
    "holdings": [
     {
      "code": "2330",
      "name": "台灣積體",
      "shares": 4000000.0,
-     "weight": 16.366,
+     "weight": 16.671,
      "cash_like": false
     },
     {
      "code": "2383",
      "name": "台光電子",
      "shares": 1450000.0,
-     "weight": 9.606,
+     "weight": 9.488,
      "cash_like": false
     },
     {
      "code": "2454",
      "name": "聯發科技",
      "shares": 1250000.0,
-     "weight": 8.783,
+     "weight": 8.91,
      "cash_like": false
     },
     {
      "code": "3017",
      "name": "奇鋐科技",
      "shares": 1800000.0,
-     "weight": 8.638,
-     "cash_like": false
-    },
-    {
-     "code": "2059",
-     "name": "川湖科技",
-     "shares": 550000.0,
-     "weight": 6.788,
+     "weight": 8.416,
      "cash_like": false
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "shares": 5800000.0,
-     "weight": 6.742,
+     "weight": 7.013,
+     "cash_like": false
+    },
+    {
+     "code": "2059",
+     "name": "川湖科技",
+     "shares": 550000.0,
+     "weight": 6.587,
      "cash_like": false
     },
     {
      "code": "1303",
      "name": "南亞塑膠",
      "shares": 15000000.0,
-     "weight": 5.449,
+     "weight": 5.576,
      "cash_like": false
     },
     {
      "code": "3653",
      "name": "健策精密",
      "shares": 480000.0,
-     "weight": 5.061,
-     "cash_like": false
-    },
-    {
-     "code": "3711",
-     "name": "日月光投",
-     "shares": 4800000.0,
-     "weight": 4.772,
+     "weight": 5.123,
      "cash_like": false
     },
     {
      "code": "2345",
      "name": "智邦科技",
      "shares": 1450000.0,
-     "weight": 4.741,
+     "weight": 4.737,
+     "cash_like": false
+    },
+    {
+     "code": "3711",
+     "name": "日月光投",
+     "shares": 4800000.0,
+     "weight": 4.728,
      "cash_like": false
     }
    ],
@@ -432,62 +432,62 @@
      "code": "2330",
      "name": "台灣積體電路製造",
      "shares": 753000.0,
-     "weight": 11.0,
+     "weight": 11.19,
      "cash_like": false
     },
     {
      "code": "2454",
      "name": "聯發科技",
      "shares": 265000.0,
-     "weight": 6.65,
+     "weight": 6.73,
      "cash_like": false
     },
     {
      "code": "2383",
      "name": "台光電子材料",
      "shares": 233000.0,
-     "weight": 5.51,
+     "weight": 5.44,
      "cash_like": false
     },
     {
      "code": "1303",
      "name": "南亞塑膠工業",
      "shares": 2900000.0,
-     "weight": 3.76,
-     "cash_like": false
-    },
-    {
-     "code": "2059",
-     "name": "川湖科技",
-     "shares": 84000.0,
-     "weight": 3.7,
+     "weight": 3.84,
      "cash_like": false
     },
     {
      "code": "3653",
      "name": "健策精密工業",
      "shares": 96000.0,
-     "weight": 3.61,
+     "weight": 3.65,
+     "cash_like": false
+    },
+    {
+     "code": "2059",
+     "name": "川湖科技",
+     "shares": 84000.0,
+     "weight": 3.59,
      "cash_like": false
     },
     {
      "code": "2317",
      "name": "鴻海精密工業",
      "shares": 2108000.0,
-     "weight": 3.3,
-     "cash_like": false
-    },
-    {
-     "code": "2308",
-     "name": "台達電子工業",
-     "shares": 404000.0,
-     "weight": 3.03,
+     "weight": 3.25,
      "cash_like": false
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "shares": 725000.0,
+     "weight": 3.12,
+     "cash_like": false
+    },
+    {
+     "code": "2308",
+     "name": "台達電子工業",
+     "shares": 404000.0,
      "weight": 3.01,
      "cash_like": false
     },
@@ -495,7 +495,7 @@
      "code": "6213",
      "name": "聯茂電子",
      "shares": 969000.0,
-     "weight": 2.81,
+     "weight": 2.86,
      "cash_like": false
     }
    ],
@@ -506,82 +506,11 @@
    "etf": "00985A",
    "name": "主動野村台灣50",
    "issuer": "野村投信",
-   "status": "ok",
+   "status": "error",
    "data_date": null,
-   "holdings": [
-    {
-     "code": "2330",
-     "name": "台灣積體電路製造",
-     "shares": 1193000.0,
-     "weight": 10.27,
-     "cash_like": false
-    },
-    {
-     "code": "6531",
-     "name": "愛普科技",
-     "shares": 2427000.0,
-     "weight": 4.29,
-     "cash_like": false
-    },
-    {
-     "code": "3711",
-     "name": "日月光投資控股",
-     "shares": 1889000.0,
-     "weight": 3.95,
-     "cash_like": false
-    },
-    {
-     "code": "3189",
-     "name": "景碩科技",
-     "shares": 2368000.0,
-     "weight": 3.73,
-     "cash_like": false
-    },
-    {
-     "code": "2383",
-     "name": "台光電子材料",
-     "shares": 236000.0,
-     "weight": 3.29,
-     "cash_like": false
-    },
-    {
-     "code": "3036",
-     "name": "文曄科技",
-     "shares": 3618000.0,
-     "weight": 3.17,
-     "cash_like": false
-    },
-    {
-     "code": "8046",
-     "name": "南亞電路板",
-     "shares": 1582000.0,
-     "weight": 3.17,
-     "cash_like": false
-    },
-    {
-     "code": "3037",
-     "name": "欣興電子",
-     "shares": 1285000.0,
-     "weight": 3.14,
-     "cash_like": false
-    },
-    {
-     "code": "2059",
-     "name": "川湖科技",
-     "shares": 121000.0,
-     "weight": 3.14,
-     "cash_like": false
-    },
-    {
-     "code": "2303",
-     "name": "聯華電子",
-     "shares": 8583000.0,
-     "weight": 2.93,
-     "cash_like": false
-    }
-   ],
+   "holdings": [],
    "source_url": "https://www.nomurafunds.com.tw/ETFWEB/product-description?fundNo=00985A&tab=Shareholding",
-   "error": null
+   "error": "RuntimeError: 頁面上找不到符合持股明細特徵的表格"
   },
   {
    "etf": "00982A",
